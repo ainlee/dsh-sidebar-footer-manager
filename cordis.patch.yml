@@ -1,0 +1,4 @@
+- insert:
+    - id: ainlee-sidebar-footer-manager
+      name: '@ainlee/dsh-sidebar-footer-manager'
+      config: {}

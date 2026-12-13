@@ -1,0 +1,39 @@
+{
+  "name": "@ainlee/dsh-sidebar-footer-manager",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Manage the DSH sidebar footer action area: icon-only, compact spacing, collapse, and responsive layout.",
+  "license": "MIT",
+  "author": "ainlee",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.3 <0.3.0",
+    "node": ">=20"
+  }
+}
