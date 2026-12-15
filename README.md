@@ -1,5 +1,7 @@
 # @ainlee/dsh-sidebar-footer-manager
 
+繁體中文（預設） | [English](README.en.md)
+
 管理 **DeepSeek Harness (DSH)** 側欄底部 action 區塊：緊湊/展開/僅圖示模式、可拖曳高度、可折疊與響應式佈局。
 
 ## 功能特色

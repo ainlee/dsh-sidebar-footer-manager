@@ -1,5 +1,7 @@
 # @ainlee/dsh-sidebar-footer-manager
 
+[繁體中文（預設）](README.md) | English
+
 Manage the **DeepSeek Harness (DSH)** sidebar footer action area: icon-only, compact spacing, collapse, and responsive layout — with resizable height and persistent settings.
 
 ## Features
