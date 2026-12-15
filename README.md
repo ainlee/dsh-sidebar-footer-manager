@@ -1,55 +1,55 @@
 # @ainlee/dsh-sidebar-footer-manager
 
-Manage the **DeepSeek Harness (DSH)** sidebar footer action area: icon-only, compact spacing, collapse, and responsive layout — with resizable height and persistent settings.
+管理 **DeepSeek Harness (DSH)** 側欄底部 action 區塊：緊湊/展開/僅圖示模式、可拖曳高度、可折疊與響應式佈局。
 
-## Features
+## 功能特色
 
-- **Three display modes**
-  - **Expanded (文字)**: single-column, full-width items with ellipsized labels.
-  - **Icon-only**: 36×36 icon buttons, labels hidden.
-  - **Compact**: flow layout, items sized to their content, wrapping to multiple rows.
-- **Resizable height** (all modes): drag the handle to adjust the footer block height; persisted to `localStorage`.
-- **Auto-expand to content minimum**: when switching modes or row height, if the stored height is smaller than the natural content height, the panel smoothly animates to the minimum.
-- **Collapsible footer**: optional collapse/expand with a chevron toggle.
-- **Responsive to sidebar width**: rail (narrow) mode is left untouched; wide mode applies layout rules.
-- **Row-height normalization**: all items share a consistent row height (`--dsh-sfm-row-h`).
-- **Settings persisted** in `localStorage` (`dsh-sidebar-footer-manager:prefs`).
+- **三種顯示模式**
+  - **展開（文字）**：單欄全寬、label 自動省略（ellipsis）、icon 18px 固定。
+  - **僅圖示**：36×36 icon 按鈕、隱藏 label、icon 18px。
+  - **緊湊**：流式排列、items 依內容寬度、自動換行至多行。
+- **可拖曳高度**（所有模式）：按住把手拖曳調整底部區塊高度；設定持久化至 `localStorage`。
+- **自動展開至內容最小高度**：切換模式或列高時，若儲存高度小於內容自然高度，面板以絲滑動畫自動展開。
+- **可折疊 footer**：可選的折疊/展開切換（chevron）。
+- **響應式**：偵測 slot 容器寬度；rail（窄）模式不套用 layout 規則。
+- **行高統一**：所有 items 共用同一行高（`--dsh-sfm-row-h`）。
+- **設定持久化**：存於 `localStorage`（`dsh-sidebar-footer-manager:prefs`）。
 
-## Installation
+## 安裝
 
-Install from the DSH plugin market, or install manually in your DSH profile.
+從 DSH 插件市場安裝，或手動安裝至 DSH profile。
 
-## Settings (via in-panel UI)
+## 設定（透過面板 UI）
 
-| Setting | Key | Default | Description |
+| 設定 | Key | 預設值 | 說明 |
 |---|---|---|---|
-| Mode | `mode` | `compact` | `expanded` / `icon-only` / `compact` |
-| Gap | `gap` | `4` | Gap between items (px) |
-| Row height | `rowHeight` | `36` | Item row height (px) |
-| Collapsible | `collapsible` | `true` | Enable collapse toggle |
-| Collapsed | `collapsed` | `false` | Collapsed state |
-| Block height | `blockHeight` | `0` | Resized height (0 = auto) |
+| 模式 | `mode` | `compact` | `expanded` / `icon-only` / `compact` |
+| 間距 | `gap` | `4` | items 間距（px） |
+| 行高 | `rowHeight` | `36` | item 行高（px） |
+| 可折疊 | `collapsible` | `true` | 啟用折疊切換 |
+| 已折疊 | `collapsed` | `false` | 折疊狀態 |
+| 區塊高度 | `blockHeight` | `0` | 拖曳後的高度（0 = 自動） |
 
-## Development
+## 開發
 
 ```bash
 node --check lib/index.js
 node --check lib/client.js
 ```
 
-## Plugin structure
+## 插件結構
 
-- `lib/index.js` — host plugin (client-side only).
-- `lib/client.js` — web client module, injects the sidebar footer manager into `sidebar.footer.action`.
-- `cordis.patch.yml` — bundle patch.
-- `icon.svg` — plugin icon.
-- `README.md` / `LICENSE`.
+- `lib/index.js` — host plugin（client-side only）。
+- `lib/client.js` — web client module，注入 `sidebar.footer.action`。
+- `cordis.patch.yml` — bundle patch。
+- `icon.svg` — 插件圖示。
+- `README.md` / `LICENSE`。
 
-## Notes
+## 注意事項
 
-- Client-side plugin: UI management is handled by `./client.js`.
-- Link-installed: changes to `lib/client.js` require a DSH Web UI reload (or restart) to take effect.
-- Dragging height does not shrink below the natural content height.
+- Client-side plugin：UI 管理由 `./client.js` 處理。
+- 連結安裝：修改 `lib/client.js` 後需重載 DSH Web UI（或重啟）才生效。
+- 拖曳高度不會低於內容的自然最小高度。
 
 ## License
 
