@@ -1,6 +1,6 @@
 {
   "name": "@ainlee/dsh-sidebar-footer-manager",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": false,
   "type": "module",
   "description": "Manage the DSH sidebar footer action area: icon-only, compact spacing, collapse, and responsive layout.",
@@ -35,5 +35,10 @@
   "engines": {
     "dsh": ">=0.2.2-rc.3 <0.5.0",
     "node": ">=20"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ainlee/dsh-sidebar-footer-manager.git"
+  },
+  "homepage": "https://github.com/ainlee/dsh-sidebar-footer-manager"
 }
