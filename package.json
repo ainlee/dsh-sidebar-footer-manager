@@ -1,6 +1,6 @@
 {
   "name": "@ainlee/dsh-sidebar-footer-manager",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "Manage the DSH sidebar footer action area: icon-only, compact spacing, collapse, and responsive layout.",
